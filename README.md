@@ -26,13 +26,6 @@ Bash
 
 docker build -t log-analizcisi .
 
-2. Projeyi Çalıştırma
-
-Komut Satırı (CLI) Modu İçin:
-Sistem loglarını (örneğin: /var/log/auth.log) Docker konteyneri içinden okuyabilmek için host dizinini volume olarak bağlamanız gerekir:
-Bash
-
-docker run -it --rm -v /var/log:/var/log log-analizcisi
 
  Kullanım ve Menü Yapısı
 
