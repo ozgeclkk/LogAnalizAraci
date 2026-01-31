@@ -1,0 +1,28 @@
+rules:
+  - name: "SSH Authentication Failure"
+    pattern: "Failed password"
+    severity: "High"
+
+  - name: "Invalid User Access Attempt"
+    pattern: "Invalid user"
+    severity: "Critical"
+
+  - name: "Service Failure"
+    pattern: "FAILED"
+    severity: "Medium"
+
+  - name: "Kernel Warning"
+    pattern: "kernel:"
+    severity: "Low"
+
+  - name: "Session Closed Unexpectly"
+    pattern: "session closed for user root"
+    severity: "Medium"
+
+  - name: "Connection Refused"
+    pattern: "Connection refused"
+    severity: "High"
+
+  - name: "Critical System Error"
+    pattern: "error"
+    severity: "Medium"

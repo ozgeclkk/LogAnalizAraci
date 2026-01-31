@@ -1,0 +1,11 @@
+services:
+  log-watcher:
+    build: .
+    image: log-analizcisi:latest
+    container_name: log_analiz_konteyner
+    stdin_open: true 
+    tty: true
+    volumes:
+      - /var/log:/var/log:ro 
+      - ./reports:/root/reports 
+    entrypoint: ./log-analizcisi

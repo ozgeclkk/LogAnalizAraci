@@ -1,0 +1,5 @@
+log-analizcisi
+*.exe
+logs/*.log
+reports/*.csv
+.dockerignore
